@@ -1,0 +1,113 @@
+/* === RESET === */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* === DUNKLER HAUPTHINTERGRUND === */
+.outer-bg {
+  background: rgb(187, 165, 116);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* === GESAMT-LAYOUT-ZEILE === */
+.layout {
+  display: flex;
+  align-items: stretch;
+}
+
+/* === AUSSENRÄNDER (dunkler Hintergrund sichtbar) === */
+.outer-space {
+  width: 60px; /* "ein paar cm" – kannst du auf 40–100px ändern */
+}
+
+/* === ROTE SEITENSTREIFEN === */
+.side-line {
+  width: 8px;
+  background: rgb(46, 0, 0);
+}
+
+/* === HAUPTBEREICH === */
+.main-area {
+  width: 2052px; /* exakt Bannerbreite */
+  display: flex;
+  flex-direction: column;
+}
+
+/* === BANNER === */
+.banner-wrapper {
+  position: relative;
+  width: 100%;
+  height: 832px;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+
+/* === LOGO (JETZT RUND) === */
+.logo {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 720px;
+  height: 720px;       /* wichtig für Kreis */
+  border-radius: 50%; /* macht es rund */
+  object-fit: cover;  /* schneidet sauber rund */
+  z-index: 5;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4); /* leichtes Abheben */
+}
+
+/* === NAVI-LEISTE === */
+.nav-bar {
+  background: rgb(46, 0, 0);
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-bar a {
+  color: #e6d3a3;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.nav-bar a:hover {
+  text-decoration: underline;
+}
+
+/* === CONTENT-BEREICH === */
+.content-box {
+  background: rgb(221, 204, 170);
+  min-height: 520px;
+  padding: 60px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.content-box h1 {
+  margin-top: 0;
+  font-size: 32px;
+}
+
+.content-box p {
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 900px;
+  margin: 0 auto 20px auto;
+}
